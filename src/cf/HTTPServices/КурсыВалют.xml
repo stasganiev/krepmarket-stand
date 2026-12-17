@@ -15,31 +15,117 @@
 			<SessionMaxAge>20</SessionMaxAge>
 		</Properties>
 		<ChildObjects>
+			<URLTemplate uuid="84866d16-3d60-4ef4-b208-fac7b99e81bd">
+				<Properties>
+					<Name>Курсы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Курсы валют</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/v1/currencies</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="2c3efb16-f1db-4960-a7c1-9e762e4a00f8">
+						<Properties>
+							<Name>Получить</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Получить</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>КурсыПолучить</Handler>
+						</Properties>
+					</Method>
+					<Method uuid="aba6bab5-b8bc-4435-8305-01c34198b468">
+						<Properties>
+							<Name>Прочие</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Прочие методы</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>Any</HTTPMethod>
+							<Handler>МетодНеПоддерживается</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
 			<URLTemplate uuid="6e3c32f8-63c9-4cfc-b9fc-b4bb43dd1e49">
 				<Properties>
 					<Name>Курс</Name>
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Курс</v8:content>
+							<v8:content>Курс валюты</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Template>/v1/{code}</Template>
+					<Template>/v1/currencies/{code}</Template>
 				</Properties>
 				<ChildObjects>
 					<Method uuid="71f0fdf3-7069-40d4-9978-89cbf1f7016c">
 						<Properties>
-							<Name>КурсGET</Name>
+							<Name>Получить</Name>
 							<Synonym>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Курс GET</v8:content>
+									<v8:content>Получить</v8:content>
 								</v8:item>
 							</Synonym>
 							<Comment/>
 							<HTTPMethod>GET</HTTPMethod>
-							<Handler>КурсМетод1</Handler>
+							<Handler>КурсПолучить</Handler>
+						</Properties>
+					</Method>
+					<Method uuid="969dc373-0f2c-4270-88fd-de80692e5ac7">
+						<Properties>
+							<Name>Прочие</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Прочие методы</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>Any</HTTPMethod>
+							<Handler>МетодНеПоддерживается</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="e33302c8-3b9b-44eb-88d7-6a50ed759dc8">
+				<Properties>
+					<Name>НеизвестныйАдрес</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Неизвестный адрес</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/*</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="8b99d017-83ce-45ef-ad64-188be359a141">
+						<Properties>
+							<Name>Любой</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Любой</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>Any</HTTPMethod>
+							<Handler>НеизвестныйАдрес</Handler>
 						</Properties>
 					</Method>
 				</ChildObjects>

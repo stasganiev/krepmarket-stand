@@ -77,6 +77,11 @@
 					<ContextMenu name="СписокНаименованиеКонтекстноеМеню" id="24"/>
 					<ExtendedTooltip name="СписокНаименованиеРасширеннаяПодсказка" id="25"/>
 				</LabelField>
+				<LabelField name="СписокДатаКурсов" id="28">
+					<DataPath>Список.ДатаКурсов</DataPath>
+					<ContextMenu name="СписокДатаКурсовКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="СписокДатаКурсовРасширеннаяПодсказка" id="30"/>
+				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>

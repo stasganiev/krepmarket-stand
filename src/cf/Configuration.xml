@@ -618,6 +618,7 @@
 			<Role>ЧтениеУчетныхЗаписейЭлектроннойПочты</Role>
 			<Role>Менеджер</Role>
 			<Role>ТолькоЧтение</Role>
+			<Role>ИспользованиеAPIКурсовВалют</Role>
 			<CommonTemplate>ОписаниеИзмененийСистемы</CommonTemplate>
 			<CommonTemplate>КомпонентаСканированияДокументов_3_0_1_1033</CommonTemplate>
 			<CommonTemplate>ПолучениеДереваОбработчиковОбновления</CommonTemplate>
