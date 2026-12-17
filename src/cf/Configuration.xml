@@ -270,6 +270,7 @@
 			<Subsystem>Склад</Subsystem>
 			<Subsystem>НСИ</Subsystem>
 			<Subsystem>ТорговоеЯдро</Subsystem>
+			<Subsystem>Воркшоп2</Subsystem>
 			<StyleItem>ВажнаяНадписьШрифт</StyleItem>
 			<StyleItem>ДобавленныйРеквизитФон</StyleItem>
 			<StyleItem>ВладелецФайловШрифт</StyleItem>
@@ -767,6 +768,7 @@
 			<CommonModule>ФайловаяСистемаСлужебныйКлиентСервер</CommonModule>
 			<CommonModule>ФизическиеЛицаКлиентСервер</CommonModule>
 			<CommonModule>ФизическиеЛицаКлиентСерверЛокализация</CommonModule>
+			<CommonModule>ЗагрузкаКурсовЦБ</CommonModule>
 			<CommonAttribute>ОтредактированныеПредопределенныеРеквизиты</CommonAttribute>
 			<ExchangePlan>ОбновлениеИнформационнойБазы</ExchangePlan>
 			<XDTOPackage>ApplicationExtensionsManifest_1_0_0_1</XDTOPackage>
@@ -775,6 +777,7 @@
 			<XDTOPackage>КонтактнаяИнформация</XDTOPackage>
 			<WebService>InterfaceVersion</WebService>
 			<HTTPService>ОткрытаяАвторизацияПочтовогоСервиса</HTTPService>
+			<HTTPService>КурсыВалют</HTTPService>
 			<EventSubscription>ВыполнитьДействияПередЗаписьюПрисоединенногоФайла</EventSubscription>
 			<EventSubscription>ДополнительныеОтчетыИОбработкиПередУдалениемИдентификатораОбъектаМетаданных</EventSubscription>
 			<EventSubscription>ЗаполнитьЗначениеРеквизитаУпорядочивания</EventSubscription>
@@ -1033,6 +1036,7 @@
 			<DataProcessor>РекомендацияПоПовышениюСкоростиРаботы</DataProcessor>
 			<DataProcessor>Сканирование</DataProcessor>
 			<DataProcessor>УправлениеХранилищемДвоичныхДанных</DataProcessor>
+			<DataProcessor>ЗагрузкаКурсовЦБ</DataProcessor>
 			<InformationRegister>БезопасноеХранилищеДанных</InformationRegister>
 			<InformationRegister>ВерсииПодсистем</InformationRegister>
 			<InformationRegister>ДлительныеОперации</InformationRegister>
@@ -1073,6 +1077,7 @@
 			<InformationRegister>УдалитьДвоичныеДанныеФайлов</InformationRegister>
 			<InformationRegister>УдалитьХранимыеФайлыВерсий</InformationRegister>
 			<InformationRegister>ЦеныНоменклатуры</InformationRegister>
+			<InformationRegister>КурсыВалютЦБ</InformationRegister>
 			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
