@@ -15,6 +15,35 @@
 			<SessionMaxAge>20</SessionMaxAge>
 		</Properties>
 		<ChildObjects>
+			<URLTemplate uuid="8fb60000-e90e-4b0d-b618-6b4522cd739e">
+				<Properties>
+					<Name>Курсы</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Курсы</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Template>/v1</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="f8bff1b9-035c-4ae8-8dd2-e8a258fe51da">
+						<Properties>
+							<Name>КурсыGET</Name>
+							<Synonym>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Курсы GET</v8:content>
+								</v8:item>
+							</Synonym>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>КурсыПолучить</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
 			<URLTemplate uuid="6e3c32f8-63c9-4cfc-b9fc-b4bb43dd1e49">
 				<Properties>
 					<Name>Курс</Name>
@@ -39,7 +68,7 @@
 							</Synonym>
 							<Comment/>
 							<HTTPMethod>GET</HTTPMethod>
-							<Handler>КурсМетод1</Handler>
+							<Handler>КурсПолучить</Handler>
 						</Properties>
 					</Method>
 				</ChildObjects>
